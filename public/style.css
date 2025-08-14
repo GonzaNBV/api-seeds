@@ -1,0 +1,288 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    background-color: #ffffff;
+    color: #212529;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+h1, h2 {
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: 32px;
+    color: #444444;
+}
+
+h2 {
+    font-size: 24px;
+    color: #6c757d;
+    margin-top: 8px;
+}
+
+main {
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+#catalog-list-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card {
+    display: flex;
+    gap: 30px;
+    padding: 30px 20px;
+    border-bottom: 1px solid #e9ecef;
+    cursor: pointer;
+}
+
+.product-card:hover {
+    background-color: #f8f9fa;
+}
+
+.product-card:last-child {
+    border-bottom: none;
+}
+
+.product-image {
+    width: 250px;
+    height: 250px;
+    flex-shrink: 0;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-content {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.product-text {
+    flex-grow: 1;
+    margin-bottom: 20px;
+}
+
+.product-title {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0 0 5px 0;
+    color: #444444;
+}
+
+.product-subtitle {
+    font-size: 16px;
+    color: #6c757d;
+    margin: 0 0 15px 0;
+}
+
+.product-description {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.product-details-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.product-details-table th, 
+.product-details-table td {
+    border: none;
+    padding: 10px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.product-details-table th {
+    background-color: #F7C309;
+    font-weight: 700;
+    color: #212529;
+    text-transform: uppercase;
+}
+
+.product-details-table td {
+    background-color: #f8f9fa;
+}
+
+.main-controls {
+    width: 100%;
+    text-align: center;
+}
+
+#toggle-form-btn {
+    font-family: 'Lato', sans-serif;
+    padding: 12px 24px;
+    background-color: #212529;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.form-container {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.hidden {
+    display: none;
+}
+
+h3 {
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+form {
+    border: 1px solid #dee2e6;
+    padding: 30px;
+}
+
+#create-form, #edit-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+form input, form button {
+    font-family: 'Lato', sans-serif;
+    width: 100%;
+    padding: 12px;
+    border-radius: 4px;
+    border: 1px solid #ced4da;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+form button {
+    background-color: #F7C309;
+    color: #212529;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+}
+
+#create-form button { 
+    grid-column: span 2; 
+}
+
+#edit-form label {
+    grid-column: span 2;
+    font-weight: 700;
+    margin-bottom: -10px;
+}
+
+#edit-form input, #edit-form button {
+    grid-column: span 2;
+}
+
+.product-detail-card {
+    background-color: #ffffff;
+    padding: 2rem;
+    border: 1px solid #dee2e6;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 12px 0;
+    border-bottom: 1px solid #f1f3f5;
+    font-size: 16px;
+}
+
+.detail-row.description-row {
+    margin: 15px 0;
+}
+
+.detail-row.description-row .detail-value {
+    text-align: justify;
+}
+
+.detail-label {
+    color: #6c757d;
+    flex-shrink: 0;
+    margin-right: 20px;
+}
+
+.detail-value {
+    text-align: right;
+    line-height: 1.6;
+}
+
+.detail-actions {
+    text-align: center;
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.detail-actions button {
+    font-family: 'Lato', sans-serif;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    min-width: 120px;
+}
+
+.btn-edit {
+    background-color: #212529;
+    color: white;
+}
+
+.btn-delete {
+    background-color: #dc3545;
+    color: white;
+}
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 40px;
+    font-size: 15px;
+    text-decoration: none;
+    color: #6c757d;
+    font-weight: 700;
+}
+
+.info-message {
+    text-align: center;
+    font-size: 18px;
+    color: #6c757d;
+    padding: 50px;
+}

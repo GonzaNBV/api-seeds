@@ -1,0 +1,10 @@
+const express = require('express');
+const router = express.Router();
+const seedController = require('../controllers/seedController');
+const validateToken = require('../middleware/authMiddleware');
+router.get('/', seedController.getAllSeeds);
+router.get('/:id', seedController.getSeedById);
+router.post('/', validateToken, seedController.createSeed);
+router.put('/:id', validateToken, seedController.updateSeed);
+router.delete('/:id', validateToken, seedController.deleteSeed);
+module.exports = router;

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Semillas</title>
+    <link rel="stylesheet" href="style.css">
+    <style>@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');</style>
+</head>
+<body>
+    <header>
+        <h1>GESTIÓN DE SEMILLAS</h1>
+        <h2>CATÁLOGO DE SEMILLAS</h2>
+    </header>
+    <main>
+        <div id="catalog-list-container">
+        </div>
+        <div class="main-controls">
+            <button id="toggle-form-btn">Crear Nueva Semilla</button>
+        </div>
+        <div class="form-container hidden">
+            <h3>Crear Nueva Semilla</h3>
+            <form id="create-form">
+                <input type="text" id="nombre" placeholder="Nombre de la Semilla" required>
+                <input type="text" id="climaIdeal" placeholder="Clima Ideal" required>
+                <input type="number" id="tiempoGerminacion" placeholder="Tiempo de Germinación (días)" required>
+                <input type="number" id="precio" placeholder="Precio" step="0.01" required>
+                <input type="number" id="stock" placeholder="Stock Inicial" required>
+                <input type="number" id="profundidadSiembra" placeholder="Profundidad (cm)" step="0.1">
+                <input type="text" id="epocaSiembra" placeholder="Época de Siembra">
+                <input type="text" id="riego" placeholder="Tipo de Riego">
+                <input type="text" id="descripcion" placeholder="Descripción">
+                <input type="text" id="imagen" placeholder="URL de la Imagen">
+                <button type="submit">Crear Semilla</button>
+            </form>
+        </div>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>

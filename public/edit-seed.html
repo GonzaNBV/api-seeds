@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Semilla</title>
+    <link rel="stylesheet" href="style.css">
+    <style>@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');</style>
+</head>
+<body>
+    <header><h1>EDITAR SEMILLA</h1></header>
+    <main>
+        <div class="form-container">
+            <form id="edit-form">
+                <label for="edit-nombre">Nombre</label><input type="text" id="edit-nombre" required>
+                <label for="edit-climaIdeal">Clima Ideal</label><input type="text" id="edit-climaIdeal" required>
+                <label for="edit-tiempoGerminacion">Tiempo de Germinación (días)</label><input type="number" id="edit-tiempoGerminacion" required>
+                <label for="edit-precio">Precio</label><input type="number" id="edit-precio" step="0.01" required>
+                <label for="edit-stock">Stock</label><input type="number" id="edit-stock" required>
+                <label for="edit-profundidadSiembra">Profundidad de Siembra (cm)</label><input type="number" id="edit-profundidadSiembra" step="0.1">
+                <label for="edit-epocaSiembra">Época de Siembra</label><input type="text" id="edit-epocaSiembra">
+                <label for="edit-riego">Riego</label><input type="text" id="edit-riego">
+                <label for="edit-descripcion">Descripción</label><input type="text" id="edit-descripcion">
+                <label for="edit-imagen">URL de la Imagen</label><input type="text" id="edit-imagen">
+                <button type="submit">Guardar Cambios</button>
+            </form>
+        </div>
+    </main>
+    <a href="/" class="back-link">← Volver al Catálogo</a>
+    <script src="edit-seed.js"></script>
+</body>
+</html>
