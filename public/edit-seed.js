@@ -2,9 +2,12 @@ document.addEventListener('DOMContentLoaded', async () => {
     const editForm = document.getElementById('edit-form');
     const params = new URLSearchParams(window.location.search);
     const seedId = params.get('id');
+    if (!seedId) { window.location.href = '/'; return; }
 
-    if (!seedId) {
-        window.location.href = '/';
+    const token = sessionStorage.getItem('authToken');
+    if (!token) {
+        alert("Debes iniciar sesión para editar.");
+        window.location.href = '/login.html';
         return;
     }
 
@@ -22,7 +25,6 @@ document.addEventListener('DOMContentLoaded', async () => {
     try {
         const response = await fetch(`/api/seeds/${seedId}`);
         const seed = await response.json();
-        
         nombreInput.value = seed.nombre;
         climaInput.value = seed.climaIdeal;
         germinacionInput.value = seed.tiempoGerminacion;
@@ -52,9 +54,6 @@ document.addEventListener('DOMContentLoaded', async () => {
             imagen: imagenInput.value,
         };
 
-        const token = prompt("Introduce tu token de administrador para guardar los cambios:");
-        if (!token) { return; }
-
         try {
             const updateResponse = await fetch(`/api/seeds/${seedId}`, {
                 method: 'PUT',
@@ -62,13 +61,12 @@ document.addEventListener('DOMContentLoaded', async () => {
                 body: JSON.stringify(updatedSeed)
             });
             if(!updateResponse.ok) {
-                const errorData = await updateResponse.json();
-                throw new Error(errorData.message || 'No se pudo actualizar la semilla.');
+                throw new Error('No se pudo actualizar la semilla. Tu sesión puede haber expirado.');
             }
             alert('Semilla actualizada exitosamente.');
             window.location.href = `/seed-detail.html?id=${seedId}`;
         } catch (error) {
-            alert(`Error: ${error.message}. Asegúrate de que el token sea válido.`);
+            alert(`Error: ${error.message}`);
         }
     });
 });
