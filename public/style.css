@@ -16,7 +16,8 @@ header {
     margin-bottom: 50px;
 }
 
-h1, h2 {
+h1,
+h2 {
     font-weight: 700;
     margin: 0;
     letter-spacing: 1px;
@@ -112,7 +113,7 @@ main {
     border-collapse: collapse;
 }
 
-.product-details-table th, 
+.product-details-table th,
 .product-details-table td {
     border: none;
     padding: 10px;
@@ -169,13 +170,15 @@ form {
     padding: 30px;
 }
 
-#create-form, #edit-form {
+#create-form,
+#edit-form {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
 }
 
-form input, form button {
+form input,
+form button {
     font-family: 'Lato', sans-serif;
     width: 100%;
     padding: 12px;
@@ -193,8 +196,8 @@ form button {
     cursor: pointer;
 }
 
-#create-form button { 
-    grid-column: span 2; 
+#create-form button {
+    grid-column: span 2;
 }
 
 #edit-form label {
@@ -203,7 +206,8 @@ form button {
     margin-bottom: -10px;
 }
 
-#edit-form input, #edit-form button {
+#edit-form input,
+#edit-form button {
     grid-column: span 2;
 }
 
@@ -285,4 +289,53 @@ form button {
     font-size: 18px;
     color: #6c757d;
     padding: 50px;
+}
+
+.login-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-container h1 {
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+#login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+    border: none;
+    padding: 0;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+#login-form label {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #6c757d;
+}
+
+#login-form input {
+    padding: 14px;
+    font-size: 16px;
+}
+
+#login-form button {
+    margin-top: 10px;
+    padding: 15px;
 }
